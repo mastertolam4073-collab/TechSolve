@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSolve | Soluciones Inteligentes</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=1600');
+      background-size: cover;
+      background-position: center;
+    }
+    .tech-title {
+      font-size: 5rem;
+      font-weight: 900;
+      background: linear-gradient(to right, #10b981, #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .section-title {
+      position: relative;
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 3px;
+      background: linear-gradient(to right, #10b981, #34d399);
+    }
+    .card {
+      transition: all 0.4s ease;
+    }
+    .card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 25px 30px -10px rgb(16 185 129 / 0.3);
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25D366;
+      color: white;
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+      z-index: 1000;
+      transition: all 0.3s;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-black/95 backdrop-blur-md z-50 border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h1 class="text-3xl font-bold text-emerald-400">TechSolve</h1>
+      <div class="space-x-8 text-lg">
+        <a href="#servicios" class="hover:text-emerald-400 transition">Servicios</a>
+        <a href="#optimizacion" class="hover:text-emerald-400 transition">Optimización</a>
+        <a href="#tecnologias" class="hover:text-emerald-400 transition">Tecnologías</a>
+        <a href="#contacto" class="hover:text-emerald-400 transition">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg h-screen flex items-center">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="tech-title mb-6">TechSolve</h1>
+      <p class="text-3xl md:text-4xl text-gray-200 mb-6">Soluciones Tecnológicas Inteligentes</p>
+      <p class="text-2xl text-emerald-300 italic">"Transformamos ideas en tecnología."</p>
+      <a href="#servicios" class="mt-10 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-12 py-5 rounded-2xl text-xl inline-block transition">
+        Ver Nuestros Servicios
+      </a>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-24 bg-gray-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="section-title text-4xl font-bold text-center mb-16">Nuestros Servicios</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <h3 class="text-2xl font-semibold mb-4 text-emerald-400">🐍 Python</h3>
+          <p class="text-gray-400">Automatizaciones, bots de WhatsApp y programas personalizados.</p>
+        </div>
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <h3 class="text-2xl font-semibold mb-4 text-blue-400">🌐 Desarrollo Web</h3>
+          <p class="text-gray-400">Páginas modernas, landing pages y sistemas web.</p>
+        </div>
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <h3 class="text-2xl font-semibold mb-4 text-purple-400">🤖 Inteligencia Artificial</h3>
+          <p class="text-gray-400">Chatbots y asistentes virtuales inteligentes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nueva Sección: Optimización de PCs y Laptops -->
+  <section id="optimizacion" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="section-title text-4xl font-bold text-center mb-16">Optimización de PCs y Laptops</h2>
+      <p class="text-center text-xl text-gray-400 mb-12 max-w-2xl mx-auto">
+        Mejora el rendimiento de tu equipo con mantenimiento profesional
+      </p>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <i class="fa-solid fa-broom text-5xl text-blue-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Limpieza Integral</h3>
+          <p class="text-gray-400">Limpieza interna completa (polvo, ventiladores y componentes).</p>
+        </div>
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <i class="fa-solid fa-memory text-5xl text-emerald-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Actualización de RAM</h3>
+          <p class="text-gray-400">Aumento de memoria RAM para mejor multitarea y velocidad.</p>
+        </div>
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <i class="fa-solid fa-hard-drive text-5xl text-orange-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Cambio a SSD</h3>
+          <p class="text-gray-400">Instalación de disco SSD para arranque y carga ultrarrápida.</p>
+        </div>
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <i class="fa-solid fa-viruses text-5xl text-red-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Eliminación de Virus y Malware</h3>
+          <p class="text-gray-400">Limpieza profunda y protección contra amenazas.</p>
+        </div>
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <i class="fa-solid fa-gear text-5xl text-purple-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Optimización del Sistema</h3>
+          <p class="text-gray-400">Ajustes avanzados para mejorar velocidad y estabilidad.</p>
+        </div>
+        <div class="card bg-gray-800 p-8 rounded-3xl">
+          <i class="fa-solid fa-battery-full text-5xl text-green-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Mejora de Batería (Laptops)</h3>
+          <p class="text-gray-400">Optimización y calibración para mayor duración de batería.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tecnologías Interactivas -->
+  <section id="tecnologias" class="py-24 bg-gray-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="section-title text-4xl font-bold text-center mb-16">Tecnologías que Dominamos</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div onclick="showModal('python')" class="card bg-gray-800 hover:bg-gray-700 cursor-pointer p-10 rounded-3xl text-center">
+          <i class="fa-brands fa-python text-6xl text-yellow-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold">Python</h3>
+        </div>
+        <div onclick="showModal('web')" class="card bg-gray-800 hover:bg-gray-700 cursor-pointer p-10 rounded-3xl text-center">
+          <i class="fa-solid fa-globe text-6xl text-blue-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold">Desarrollo Web</h3>
+        </div>
+        <div onclick="showModal('ia')" class="card bg-gray-800 hover:bg-gray-700 cursor-pointer p-10 rounded-3xl text-center">
+          <i class="fa-solid fa-brain text-6xl text-purple-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold">Inteligencia Artificial</h3>
+        </div>
+        <div onclick="showModal('hardware')" class="card bg-gray-800 hover:bg-gray-700 cursor-pointer p-10 rounded-3xl text-center">
+          <i class="fa-solid fa-microchip text-6xl text-orange-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold">Arduino & ESP32</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-[100]">
+    <div class="bg-gray-900 rounded-3xl max-w-lg w-full mx-4 p-10">
+      <h2 id="modal-title" class="text-3xl font-bold mb-8"></h2>
+      <div id="modal-content" class="text-gray-300 space-y-4 text-lg"></div>
+      <button onclick="closeModal()" class="mt-10 w-full bg-emerald-600 hover:bg-emerald-500 py-4 rounded-2xl font-semibold text-lg">
+        Cerrar
+      </button>
+    </div>
+  </div>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-24 bg-gray-900">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-6">¿Quieres una solución personalizada?</h2>
+      <p class="text-2xl text-gray-400 mb-12">Hablemos de tu proyecto</p>
+      
+      <a href="https://wa.me/59176253501" target="_blank"
+         class="inline-flex items-center gap-4 bg-green-600 hover:bg-green-500 text-white font-bold px-16 py-7 rounded-3xl text-2xl transition">
+        <i class="fa-brands fa-whatsapp text-4xl"></i>
+        Escribir al WhatsApp: 76253501
+      </a>
+    </div>
+  </section>
+
+  <!-- Botón WhatsApp Flotante -->
+  <a href="https://wa.me/59176253501" target="_blank" class="whatsapp-float">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <footer class="py-12 border-t border-gray-800 text-center text-gray-500">
+    <p class="text-xl">TechSolve © 2026</p>
+    <p class="mt-2 text-sm">El Alto, Bolivia</p>
+    <p class="mt-4 text-xs text-gray-600">Luis Manuel Tola Mejia</p>
+  </footer>
+
+  <script>
+    function showModal(type) {
+      const modal = document.getElementById('modal');
+      const title = document.getElementById('modal-title');
+      const content = document.getElementById('modal-content');
+
+      if (type === 'python') {
+        title.textContent = "Python";
+        content.innerHTML = `<ul class="list-disc pl-6 space-y-3">
+          <li>Automatización de tareas</li>
+          <li>Bots para WhatsApp</li>
+          <li>Programas de escritorio</li>
+        </ul>`;
+      } else if (type === 'web') {
+        title.textContent = "Desarrollo Web";
+        content.innerHTML = `<ul class="list-disc pl-6 space-y-3">
+          <li>Páginas web modernas</li>
+          <li>Landing pages</li>
+          <li>Portafolios profesionales</li>
+        </ul>`;
+      } else if (type === 'ia') {
+        title.textContent = "Inteligencia Artificial";
+        content.innerHTML = `<ul class="list-disc pl-6 space-y-3">
+          <li>Chatbots inteligentes</li>
+          <li>Reconocimiento de voz</li>
+          <li>Asistentes virtuales</li>
+        </ul>`;
+      } else if (type === 'hardware') {
+        title.textContent = "Arduino & ESP32";
+        content.innerHTML = `<ul class="list-disc pl-6 space-y-3">
+          <li>Proyectos IoT</li>
+          <li>Automatización electrónica</li>
+          <li>Sistemas con sensores</li>
+        </ul>`;
+      }
+      modal.classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
